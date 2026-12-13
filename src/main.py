@@ -15,7 +15,7 @@ from openpyxl.utils import get_column_letter
  
 BASE_DIR = Path(__file__).resolve().parent.parent
  
-INPUT_FILE = BASE_DIR / "input" / "input.xlsx"
+INPUT_FILE = BASE_DIR / "input" / "sample_sales.xlsx"
 OUTPUT_DIR = BASE_DIR / "output"
 OUTPUT_FILE = OUTPUT_DIR / "sales_report.xlsx"
  
